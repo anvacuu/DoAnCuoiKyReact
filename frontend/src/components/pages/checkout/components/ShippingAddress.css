@@ -1,0 +1,48 @@
+.shipping-address-card {
+  border: none;
+}
+
+.shipping-address-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #232321;
+  margin-bottom: 14px;
+}
+
+.shipping-address-item {
+  margin-bottom: 16px;
+}
+
+.shipping-address-input {
+  border-radius: 6px;
+  border: 1.2px solid #e0e0e0;
+  background: #fff;
+  height: 40px;
+  font-size: 15px;
+  padding: 0 12px;
+  color: #232321;
+  transition: border 0.2s;
+}
+.shipping-address-input:focus {
+  border-color: #4a69e2;
+  background: #fff;
+  color: #232321;
+}
+
+.shipping-address-note {
+  display: block;
+  margin-top: -12px;
+  margin-bottom: 16px;
+  font-size: 12px;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #fff inset !important;
+  box-shadow: 0 0 0 1000px #fff inset !important;
+  -webkit-text-fill-color: #232321 !important;
+  color: #232321 !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
